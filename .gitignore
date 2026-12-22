@@ -1,7 +1,7 @@
 *
 !.gitignore
 !docker-compose-node.yaml
-!docker-compose-vps.yaml
+!docker-compose-server.yaml
 !.env.example
 !docs/
 !docs/**
