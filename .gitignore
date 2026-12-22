@@ -1,0 +1,9 @@
+*
+!.gitignore
+!docker-compose-node.yaml
+!docker-compose-vps.yaml
+!.env.example
+!docs/
+!docs/**
+!.github/
+!.github/**
