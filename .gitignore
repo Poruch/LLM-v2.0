@@ -1,9 +1,80 @@
-*
-!.gitignore
-!docker-compose-node.yaml
-!docker-compose-server.yaml
-!.env.example
-!docs/
-!docs/**
-!.github/
-!.github/**
+# ===== .NET =====
+bin/
+obj/
+out/
+TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+*.nupkg
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ===== Rider / VS Code / IDE =====
+.idea/
+*.iml
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+!.vscode/settings.json
+*.swp
+
+# ===== Секреты и локальная конфигурация =====
+.env
+.env.local
+.env.*.local
+appsettings.Local.json
+secrets.json
+*.pfx
+*.key
+*.pem
+
+# .env.example и compose-файлы НЕ игнорируем (они должны быть в Git)
+
+# ===== Node / фронтенд (если Presentation на JS/TS/Blazor+Node) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+.vite/
+.parcel-cache/
+
+# ===== Docker / локальные данные и тома =====
+volumes/
+data/
+docker-data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pid
+
+# ===== LLM-артефакты и тяжёлые файлы =====
+models/
+*.gguf
+*.bin
+*.safetensors
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.tar
+*.tar.gz
+*.zip
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===== Прочее =====
+*.tmp
+*.bak
+*.orig
+coverage/
