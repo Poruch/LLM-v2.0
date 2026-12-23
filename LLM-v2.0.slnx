@@ -1,2 +1,11 @@
 <Solution>
+  <Folder Name="/AgentTests/">
+    <Project Path="Tests/AgentTests/AgentTests.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="Presentation/TBot/TBot.csproj" />
+  </Folder>
+  <Project Path="AgentNode/AgentNode.csproj" />
+  <Project Path="RouterServer/RouterServer.csproj" />
+  <Project Path="SharedContracts/SharedContracts.csproj" />
 </Solution>
